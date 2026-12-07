@@ -69,30 +69,30 @@ export const HOTEL_INFO = {
 };
 
 export const HERO_PHOTO: PhotoAsset = {
-  src: '/src/assets/images/hero_clos_manor_1796631910151.jpg',
+  src: './assets/aistudio/hero_clos_manor_1796631910151.jpg',
   alt: "Façade en pierre de tuffeau du Clos des Vignes entourée de jardins et vignobles à Amboise à l'heure dorée",
 };
 
 const PHOTOS = {
   manor: HERO_PHOTO,
   garden: {
-    src: '/src/assets/images/garden_walkway_terrace_1796631910926.jpg',
+    src: './assets/aistudio/garden_walkway_terrace_1796631910926.jpg',
     alt: 'Allée pavée, roseraie blanche et terrasse panoramique dominant les coteaux viticoles d’Amboise',
   },
   traditionJardin: {
-    src: '/src/assets/images/chambre_tradition_jardin_1796631911843.jpg',
+    src: './assets/aistudio/chambre_tradition_jardin_1796631911843.jpg',
     alt: 'Chambre Tradition Jardin avec boiseries vert sauge, lit Queen Size en lin et porte-fenêtre sur le parc',
   },
   superieurePoutres: {
-    src: '/src/assets/images/chambre_superieure_poutres_1796631912711.jpg',
+    src: './assets/aistudio/chambre_superieure_poutres_1796631912711.jpg',
     alt: 'Chambre Supérieure Poutres & Pierre avec lit King Size, murs de tuffeau et baignoire îlot sculpturale',
   },
   suitePrestige: {
-    src: '/src/assets/images/suite_prestige_panoramique_1796631912329.jpg',
+    src: './assets/aistudio/suite_prestige_panoramique_1796631912329.jpg',
     alt: 'Suite Prestige Panoramique avec salon privé et terrasse ouvrant sur les vignes au coucher du soleil',
   },
   petitDejeunerDetente: {
-    src: '/src/assets/images/petit_dejeuner_detente_1796631912506.jpg',
+    src: './assets/aistudio/petit_dejeuner_detente_1796631912506.jpg',
     alt: 'Verrière baignée de lumière pour le petit-déjeuner artisanal face au jardin et au bassin de détente',
   },
 } as const;
